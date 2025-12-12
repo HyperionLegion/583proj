@@ -1,0 +1,1 @@
+/usr/bin/c++ -fPIC  -Wl,--gc-sections -shared  -o SelectiveVectorizationPass.so CMakeFiles/SelectiveVectorizationPass.dir/Pass.cpp.o  -Wl,-rpath,"\$ORIGIN/../lib:" 
